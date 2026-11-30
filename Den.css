@@ -1,0 +1,710 @@
+/* ======================== Parts of this CSS Template have been adapted from the following users below, but I have changed the code quite a bit since theirs was outdated in certain parts!!! ========================  
+
+DO NOT. REMOVE THE CREDIT.
+
+Majority of edits and tweaks have been made by Shadow #591622, This has become a template that has a slightly different style to Katie and Jester, thus it’s under my Lioden Tag and not theirs! I’m not going to mark what I changed/edited. But it was a lot considering the old formats were OUTDATED and codes that they added no longer work.
+
+ORIGINAL Template made by katie (#106445) and jester (#187561), please check their Template for the full list of users as there are many. */
+
+/* FONTS */
+body {font-family: Verdana;}
+ 
+.topbar {font-family: Verdana;}
+ 
+.navbar {font-family: Verdana;}
+
+/* BACKGROUNDS */ 
+@media screen and (min-width: 601px) { 
+body {
+background: url('https://images.unsplash.com/photo-1610056813860-16e42beee98f?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D') center center / cover no-repeat fixed;
+background-size: 100%;
+background-size: cover;
+color: #1e1103; } }
+
+@media screen and (max-width: 600px){
+body {
+background: url('https://images.unsplash.com/photo-1610056813860-16e42beee98f?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D') center center / cover no-repeat fixed;
+background-size: cover;
+color: #1e1103; } }
+
+
+ /* SCROLL BAR */
+::-webkit-scrollbar {
+width: 7px;
+height: 7px; }
+::-webkit-scrollbar-track {
+background: #B69AC2;}
+::-webkit-scrollbar-thumb {
+background: #251028; } 
+ 
+/* HEADERS - Can remove the H1 “Before” if they don’t want a den title, H3 is the default text */
+
+h1 {
+color: transparent !important;
+font-size: 0px !important;
+text-align: center !important;
+position: relative !important;}
+
+h1::before {
+content: "Golden Knight" !important;
+color: #1e1103;
+font-family: "Verdana", sans-serif !important;
+font-size: 34px !important;
+font-weight: 900 !important;
+letter-spacing: -0.5px !important;
+
+background: linear-gradient(180deg, #dda1a1 0%, #E6B86A 100%) !important;
+-webkit-background-clip: text !important;
+background-clip: text !important;
+-webkit-text-fill-color: transparent !important;
+-webkit-text-stroke: 1px #876375 !important;
+filter: drop-shadow(1px 5px 2px rgba(0, 0, 0, 0.9)) !important;
+
+}
+
+h2 {
+color: #1e1103 !important;
+font-size: 24px;}
+
+h3 {
+color: #1e1103 !important;
+font-size: 18px;}
+
+/* LINKS - Every Link on the page.*/
+
+a:link,
+a:visited {
+color: #390749 !important;
+background: none !important; }
+   
+a:hover {
+color: #f5d79d !important; }
+
+/* Beetle Glow! */
+img[src*="beetle"], img[src*="gb.png"], img[src*="sb.png"] {
+    filter: drop-shadow(0px 0px 4px #ffd700) !important;
+    transition: transform 0.2s ease !important;
+}
+
+/* --- Mound Box Glow --- */
+.mound-grid img {
+    filter: drop-shadow(0px 0px 5px #59311a) !important;
+    transition: transform 0.2s ease !important;
+}
+
+/* MAIN PANEL - The big gray stripe in the center in front of the background. */ 
+.container.main {
+background: rgba(182, 154, 194, .5);
+border: solid;
+box-shadow: none;
+border-radius: 10px; }
+.col-md-9 {
+background: none; } 
+ 
+/* TOPBAR, NAVBAR, & BREADCRUMB */
+.topbar {
+background: #460e17 !important; 
+background: linear-gradient(180deg, #E6B86A 0%, #D896A3 100%) !important;
+color: #debdd1 !important; 
+border: none;
+border-radius: 9px;
+overflow: hidden;
+}
+ 
+.navbar {
+background: linear-gradient(180deg, #E6B86A 0%, #D896A3 100%) !important;
+color: #debdd1 !important;
+border: none;
+border-radius: 12px;
+overflow: hidden;
+}
+
+.navbar li a:hover {
+background: linear-gradient(90deg, #976ac1 0%, #b69ac2 100%) !important;
+color: #debdd1 !important; 
+border-radius: 8px;
+}
+
+/* Mobile Fixes */
+.navbar-toggle {
+border: none !important;
+background: linear-gradient(90deg, #e99942 0%, #f396d3 100%) !important;
+}
+
+.navbar-collapse {
+box-shadow: none !important;
+border-top: none !important;
+}
+
+/* BOOKMARK BAR */
+.breadcrumb {
+background: linear-gradient(180deg, #E6B86A 0%, #D896A3 100%) !important;
+color: #1e1103 !important;
+border: none !important;
+border-radius: 9px !important;} 
+.breadcrumb .active {
+color: #1e1103; }
+
+/* ALERTS (I don’t touch these) */
+.alert, .alert-success, .alert-info {
+    background: #739665 !important;
+    border: 1px solid #HEX !important;
+    border-radius: 6px !important;
+    padding: 12px 20px !important;
+    color: #HEX !important;
+}
+.alert a, .alert-success a, .alert-info a {
+    color: #aa2a9c !important;
+    text-decoration: underline !important;
+    font-weight: bold !important;
+}
+.alert a:hover, .alert-success a:hover, .alert-info a:hover {
+    color: #c709ff !important;
+}
+
+.alert-danger, .alert-warning {
+    background: #701515 !important;
+    border: 1px solid #950000 !important;
+    border-radius: 6px !important;
+    padding: 12px 20px !important;
+    color: #ff1f1f !important;
+}
+.alert-danger a, .alert-warning a {
+    color: #ce39be !important; 
+    text-decoration: underline !important;
+    font-weight: bold !important;
+}
+.alert-danger a:hover, .alert-warning a:hover {
+    color: #c709ff !important;
+}
+
+
+/* COMMENT BOX - The actual Box Background */
+div#commentBox {
+background: linear-gradient(180deg, #B69AC2 0%, #D896A3 100%) !important;
+border: none !important;
+border-radius: 9px !important;
+position: relative !important;
+padding-top: 40px !important;
+}
+div#commentBox > b, div#commentBox > strong {
+display: none !important;
+}
+
+#comment::placeholder { color: #ffffff !important; }
+
+/* GREETING TEXT */
+div#commentBox::before {
+content: "The gates may be currently closed. Leave an offering for later?" !important;
+position: absolute !important;
+top: 8px !important;
+left: 0px !important;
+width: 100% !important;
+font-family: 'Cinzel', serif !important; 
+font-size: 17px !important;   
+font-weight: normal !important;   
+letter-spacing: 0.5px !important;
+text-align: center !important;
+color: #1e1103 !important;
+text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.9) !important; 
+display: block !important;
+}
+
+/* INDIVIDUAL COMMENTS */
+.comment {  
+background: linear-gradient(190deg, #E6B86A 0%, #B69AC2 100%) !important;
+border: none !important;
+border-bottom: none !important;
+border-radius: 0px !important;
+color: #190e23 !important;
+text-align: left !important;
+}
+.comment:nth-child(even) {  
+background: linear-gradient(110deg, #E6B86A 0%, #B69AC2 100%) !important;
+}
+
+/* TIMESTAMPS */
+.text-muted {
+color: #190e23 !important; 
+}
+
+/* BUTTONS */
+button, input[type="submit"], .btn-primary {
+background: linear-gradient(180deg, #B69AC2 0%, #D896A3 100%) !important;
+color: #2D1B24 !important;
+border: 1px solid #2D1B24 !important;
+border-radius: 6px !important;
+}
+
+/* PLAYER TABLE ADJUSTMENTS */
+table#player.table hr {
+display: none !important; 
+}
+table#player.table div.xlarge { 
+margin-top: 10px !important; 
+}
+
+/* SIDE PANELS */ 
+.panel {
+background: linear-gradient(90deg, #B69AC2 0%, #E6B86A 100%) !important;
+color: #552736 !important;
+border: none !important;
+border-radius: 9px !important;
+box-shadow: none !important;  }
+
+/* PROGRESS BARS */
+
+.progress-bar {
+background: linear-gradient(180deg, #D896A3 0%, #B69AC2 100%) !important;
+border-radius: 0px !important; }
+
+.progress-bar-warning { 
+background: #HEX !important;
+color: #ffffff !important;}
+.progress-bar-danger { 
+background: #HEX !important;
+color: #HEX !important;}
+.progress-bar-success { 
+background: #HEX !important;
+color: #HEX !important;}
+
+.progress div {
+color: #1e1103 !important; }
+
+/* PROGRESS BAR BACKGROUND */
+.progress {
+background:  #dfa33e;
+color: #HEX !important;
+border-radius: 6px !important;
+border: 2px double #6c144a !important; }
+
+/* Please Chat fix istg just fix */
+.s-chat-message_menu {
+display: inline-flex !important;
+visibility: visible !important;
+opacity: 1 !important;
+box-sizing: border-box !important;
+}
+
+/* CHAT */
+#fraSidebarChat {
+background: transparent !important;
+border: transparent !important;
+border-radius: 3px !important;
+overflow: visible !important;
+}
+#fraSidebarChat h3,
+#fraSidebarChat h3 a {
+color: #981be4 !important;
+font-family: Arial, Helvetica, sans-serif !important;
+font-weight: bold !important;
+}
+#fraSidebarChat iframe {
+background: transparent !important;
+border: none !important;
+}
+#fraSidebarChat select {
+background: #FFF9E6 !important;
+color: #8e45b0 !important;
+border: none !important;
+border-radius: 4px !important;
+}
+#fraSidebarChat button,
+#fraSidebarChat .btn,
+#btnChatSettings,
+#btnLoadNewMessages,
+.s-chat-message_menu {
+background: none !important;
+color: #FFF9E6 !important;
+border: none !important;
+border-radius: 4px !important;
+}
+
+
+#btnChatSettings::before {
+content: "⚙" !important;
+color: #FFF9E6 !important;
+font-size: 16px !important;
+width: 17px !important;
+height: 16px !important;
+line-height: 16px !important;
+display: inline-block !important;
+transform: none !important;
+}
+#btnLoadNewMessages::before {
+content: "⟳" !important;
+color: #FFF9E6 !important;
+font-size: 16px !important;
+width: 17px !important;
+height: 16px !important;
+line-height: 16px !important;
+margin-top: 4px !important;
+margin-left: -3px !important;
+display: inline-block !important;
+transform: none !important;
+}
+.s-chat-message_menu::before {
+content: "•••" !important;
+color: #FFF9E6 !important;
+font-family: Arial, sans-serif !important;
+font-size: 9px !important;
+letter-spacing: 0.5px !important;
+width: 18px !important;
+height: 7px !important;
+line-height: 9px !important;
+display: inline-block !important;
+transform: none !important;
+}
+
+
+
+#chatMessageList .s-chat-message:nth-child(odd),
+.s-chat-message:nth-child(odd) {
+background: linear-gradient(90deg, #B69AC2 0%, #D896A3 100%) !important;
+color: #190e23 !important;
+border: 1px solid #190e23 !important;
+}
+#chatMessageList .s-chat-message:nth-child(even),
+.s-chat-message:nth-child(even) {
+background: linear-gradient(90deg, #E6B86A 0%, #a773bd 100%) !important;
+color: #190e23 !important;
+border: 1px solid #190e23 !important;
+}
+#chatMessageList {
+background: #dd94ac !important;
+}
+
+.s-chat-message_timestamp {
+color: #190e23 !important;
+}
+
+#btnChatSettings,
+.s-chat-message_menu {
+display: inline-flex !important;
+align-items: center !important;
+justify-content: center !important;
+text-align: center !important;
+transform: none !important;
+padding: 0 !important;
+}
+#btnChatSettings i,
+.s-chat-message_menu i,
+#btnChatSettings .fa,
+.s-chat-message_menu .fa,
+#fraSidebarChat button i,
+#fraSidebarChat button .fa,
+#btnLoadNewMessages i {
+display: none !important;
+}
+
+div#lblCharacterCounter {
+color: #612e70 !important; }
+
+html.nolayout {
+background: none !important; }
+
+
+button#label_currentChannel
+{
+background: #3f1d5e !important;
+color: #C3A8BF !important;
+border: none !important;
+padding: 5px;
+border: 2px solid #cf9fc4 !important;
+border-radius: 0px !important;
+box-shadow: 0px 0px 5px 2px #4a704d !important;
+text-shadow: 0px 0px 0px #cf9fc4 !important;
+}
+
+ 
+/* KING DYNASTY/FEATURED/ETC. */
+
+.feature {
+background: linear-gradient(180deg, #edca48 0%, #f396d3 100%) !important;
+color: #ffffff !important;
+border: 3px double #ffffff !important;
+border-radius: 0px !important;
+}
+
+/* DYNASTY */
+div.left {
+background: linear-gradient(180deg, #edca48 0%, #f396d3 100%) !important;
+color: #ffffff !important;
+border: 6px none #c27a91 !important;
+border-radius: 6px !important;
+}
+
+.xsmall {
+font-size: 14px !important;
+}
+ 
+/* KING PROFILE - Top: King’s Name/Title Bar .inner-table .left: Info about Den (Territory/Stats)
+.inner-table .right: Text next to King’s Info */
+
+.table {
+background: linear-gradient(180deg, #B69AC2 0%, #D896A3 100%) !important;
+border: none !important;
+border-collapse: separate;
+border-radius: 9px;
+}
+
+#about {
+position: relative;
+border-collapse: collapse;
+border-radius: 0px;
+overflow: hidden;
+width: 100%;
+}
+
+.top, .bottom, th {
+background: linear-gradient(140deg, #e99942 0%, #dfc7d2 100%) !important;
+color: #643346 !important;
+border: none !important;
+border-radius: 9px !important; }
+
+.table .left {
+background: linear-gradient(90deg, #D896A3 0%, #dfa33e 100%) !important;
+border-radius: 9px !important; }
+
+.inner-table .left {
+background: #HEX !important;
+border-radius: 5px !important;  }
+
+.inner-table .right {
+background: linear-gradient(90deg, #bb6ead 0%, #B69AC2 100%) !important;
+border-radius: 5px !important; 
+color: #1e1103 !important; } 
+
+.right_odd {
+background: none !important; }
+
+/* LION AND USER AVATAR OPACITY */
+
+div#lion_image {
+opacity: 1.0;
+border-radius: 50%;
+overflow: hidden; }   
+table#player img {
+opacity: 1.0;
+border-radius: 50%; }
+
+/* LIODEN LOGO REPLACER */
+div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
+    display: none !important;
+}
+
+div.container.main>div:nth-child(1)>nav>div.navbar-header>a {
+    position: relative !important;
+    z-index: 999999 !important;
+    display: inline-block !important;
+}
+
+div.container.main>div:nth-child(1)>nav>div.navbar-header>a::after {
+    content: "" !important;
+    position: absolute !important;
+    top: -10px !important;
+    left: -13px !important;    
+    z-index: 999999 !important; 
+    width: 150px !important;   
+    height: 130px !important;  
+    background-image: url('https://i.postimg.cc/rm8Tm91p/image.png') !important;
+    background-size: contain !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+}
+
+.navbar, .navbar-header, .container.main, nav {
+    overflow: visible !important;
+}
+
+.navbar-nav {
+    padding-left: 95px !important;
+}
+ 
+/* TEXT BOXES & BUTTONS */
+ 
+input, textarea, select, button.button,
+a.btn.btn-default.button {
+background: linear-gradient(180deg, #E6B86A 0%, #a773bd 100%) !important;
+border: none !important;
+border-radius: 4px !important;
+color: #190e23 !important;
+text-shadow: none !important;
+}
+
+/* FIXED THE STUPID ENERGY BAR! */
+form:has(input[name="freeEnergyBoost"]) {
+display: block !important;
+width: 100% !important;
+box-sizing: border-box !important;
+}
+
+form:has(input[name="freeEnergyBoost"]) .panel.panel-default {
+max-width: 100% !important;
+box-sizing: border-box !important;
+overflow: hidden !important;
+}
+
+form:has(input[name="freeEnergyBoost"]) input[type="submit"] {
+max-width: 100% !important;
+box-sizing: border-box !important;
+white-space: nowrap !important;
+}
+
+input[name="freeEnergyBoost"] {
+font-size: 13px !important;
+font-family: Ariel, sans-serif !important;
+}
+
+
+
+.cave-grid,
+.mound-grid {
+background: #e3b08c !important;
+color: #380053 !important;
+border: none !important;
+border-radius: 10px !important; }
+
+.cave-grid:has(img[src*="banner"]) img,
+img[src*="overviewbanner.png"],
+img[src*="nestingbanner.png"],
+img[src*="unsortedlionsbanner.png"] {
+width: 100% !important;
+height: 60px !important;
+}
+
+a:hover, a:active, 
+.feature:hover, .panel:hover, .cave-grid:hover,
+input:hover, select:hover, textarea:hover {
+    filter: brightness(114%) !important;
+    transition: filter 0.2s ease !important;
+}
+
+img[src*="beetle"]:hover, img[src*="gb.png"]:hover, img[src*="sb.png"]:hover {
+    transform: scale(1.2) !important;
+} 
+
+
+
+div.cave-grid>img {
+content: url('https://images.unsplash.com/photo-1513346940221-6f673d962e97?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D')!important;
+object-fit: cover !important;
+object-position: center 70% !important;
+width: 110% !important;
+height: 120px !important;
+}
+
+div.mound-grid>img {
+content: url('https://images.unsplash.com/photo-1503117388374-af436bb2be2c?q=80&w=725&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D')!important;
+object-fit: cover !important;
+object-position: center 50% !important;
+width: 150px !important;
+height: 70px !important;
+}
+
+a[href="cave.php?id=295178"] div.cave-grid>img {
+    content: url('https://images.unsplash.com/photo-1721374459196-b118a2469d1f?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D') !important;
+    object-fit: cover !important;
+    object-position: center 76% !important;
+    height: 120px !important;
+}
+
+
+/* Codes here were originally made by Pandora #144118 and Kat .:Red Lion of Voltron:. #94329 
+But I replaced the animation and keyframesPulse myself. By Shadow.
+Credit may not be removed! */
+
+
+/* MEMBER ONLINE */
+.member-online {
+ display: inline-block;
+ box-sizing: border-box;
+ content: url('https://i.postimg.cc/SxC6PgF0/image.png');
+ width: 20px !important;
+ height: 20px !important;
+ animation: Pulse 2.5s infinite ease-in-out; }
+	
+/* MEMBER OFFLINE */
+.member-offline {
+ display: inline-block;
+ box-sizing: border-box;
+ content: url('https://i.postimg.cc/jjncfVhh/image.png');
+ width: 20px !important;
+ height: 20px !important;
+ opacity: 0.5;
+}
+
+@keyframes Pulse {
+ 0% {
+ transform: scale(1);
+ filter: drop-shadow(0 0 0px rgba(255, 255, 255, 0));
+ }
+ 50% {
+ transform: scale(1.13);
+ filter: drop-shadow(0 0 4px rgba(255, 255, 255, 0.8));
+ }
+ 100% {
+ transform: scale(1);
+ filter: drop-shadow(0 0 0px rgba(255, 255, 255, 0));
+ }
+}
+
+/* CREDITS - DO NOT REMOVE - Template has changed enough to be labeled under my Lioden Tag! */
+
+.breadcrumb::before {
+ content: "CSS by Shadow #591622" !important;
+ color: #8348ff !important;
+ font-size: 12px !important;
+ font-weight: bold !important;
+ position: absolute !important;
+ right: 135px !important;
+}
+
+@media only screen and (max-width: 1199px) and (min-width: 992px)  {
+ .breadcrumb::after {
+  right: 20%;
+ }
+ }
+
+@media only screen and (max-width: 991px) and (min-width: 768px)  {
+ .breadcrumb::after {
+  right: 20%;
+ }
+ }
+
+@media only screen and (max-width: 767px) {
+ .breadcrumb::after {
+ right: 22%;
+ }
+
+/* Mobile Fix */
+@media only screen and (max-width: 767px) {
+ .breadcrumb::after {
+ right: 22%;
+}
+
+.navbar .navbar-collapse,
+.navbar .navbar-nav,
+.navbar .nav {
+padding: 0 0 10px 0 !important;
+margin: 0 !important;
+text-align: left !important;
+}
+
+.navbar-collapse ul {
+padding-left: 0 !important;
+margin-left: 0 !important;
+text-align: left !important;
+}
+
+.navbar .navbar-nav li,
+.navbar .navbar-nav li a,
+.navbar .nav li,
+.navbar .nav li a {
+text-align: left !important;
+padding-left: 15px !important;
+margin-left: 0 !important;
+display: block !important;
+width: 100% !important;
+}
+}
