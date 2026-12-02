@@ -16,14 +16,14 @@ body {font-family: Verdana;}
 /* BACKGROUNDS */ 
 @media screen and (min-width: 601px) { 
 body {
-background: url('https://images.unsplash.com/photo-1610056813860-16e42beee98f?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D') center center / cover no-repeat fixed;
+background: url('https://i.postimg.cc/9M0BX7X2/image.png') center center / cover no-repeat fixed;
 background-size: 100%;
 background-size: cover;
 color: #1e1103; } }
 
 @media screen and (max-width: 600px){
 body {
-background: url('https://images.unsplash.com/photo-1610056813860-16e42beee98f?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D') center center / cover no-repeat fixed;
+background: url('https://i.postimg.cc/9M0BX7X2/image.png') center center / cover no-repeat fixed;
 background-size: cover;
 color: #1e1103; } }
 
@@ -46,19 +46,19 @@ text-align: center !important;
 position: relative !important;}
 
 h1::before {
-content: "Golden Knight" !important;
+content: "Sunlit Fortune" !important;
 color: #1e1103;
 font-family: "Verdana", sans-serif !important;
 font-size: 34px !important;
 font-weight: 900 !important;
 letter-spacing: -0.5px !important;
 
-background: linear-gradient(180deg, #dda1a1 0%, #E6B86A 100%) !important;
+background: linear-gradient(180deg, #8c4717 0%, #E6B86A 100%) !important;
 -webkit-background-clip: text !important;
 background-clip: text !important;
 -webkit-text-fill-color: transparent !important;
--webkit-text-stroke: 1px #876375 !important;
-filter: drop-shadow(1px 5px 2px rgba(0, 0, 0, 0.9)) !important;
+-webkit-text-stroke: 1px #8c3217 !important;
+filter: drop-shadow(1px 5px 2px rgba(40, 50, 23, 0.9)) !important;
 
 }
 
@@ -94,7 +94,7 @@ img[src*="beetle"], img[src*="gb.png"], img[src*="sb.png"] {
 
 /* MAIN PANEL - The big gray stripe in the center in front of the background. */ 
 .container.main {
-background: rgba(182, 154, 194, .5);
+background: rgba(182, 154, 194, .6);
 border: solid;
 box-shadow: none;
 border-radius: 10px; }
@@ -191,7 +191,7 @@ div#commentBox > b, div#commentBox > strong {
 display: none !important;
 }
 
-#comment::placeholder { color: #ffffff !important; }
+#comment::placeholder { color: #1e1103 !important; }
 
 /* GREETING TEXT */
 div#commentBox::before {
@@ -273,7 +273,7 @@ color: #1e1103 !important; }
 
 /* PROGRESS BAR BACKGROUND */
 .progress {
-background:  #dfa33e;
+background:  #e0a849;
 color: #HEX !important;
 border-radius: 6px !important;
 border: 2px double #6c144a !important; }
@@ -587,7 +587,7 @@ img[src*="beetle"]:hover, img[src*="gb.png"]:hover, img[src*="sb.png"]:hover {
 
 
 div.cave-grid>img {
-content: url('https://images.unsplash.com/photo-1513346940221-6f673d962e97?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D')!important;
+content: url('https://i.postimg.cc/sXZbM0s1/image.png')!important;
 object-fit: cover !important;
 object-position: center 70% !important;
 width: 110% !important;
@@ -640,7 +640,7 @@ Credit may not be removed! */
  filter: drop-shadow(0 0 0px rgba(255, 255, 255, 0));
  }
  50% {
- transform: scale(1.13);
+ transform: scale(1.13); /* Subtle grow */
  filter: drop-shadow(0 0 4px rgba(255, 255, 255, 0.8));
  }
  100% {
@@ -649,7 +649,7 @@ Credit may not be removed! */
  }
 }
 
-/* CREDITS - DO NOT REMOVE - Template has changed enough to be labeled under my Lioden Tag! */
+/* CREDITS */
 
 .breadcrumb::before {
  content: "CSS by Shadow #591622" !important;
@@ -677,7 +677,8 @@ Credit may not be removed! */
  right: 22%;
  }
 
-/* Mobile Fix */
+/* Mobile Move Fix */
+
 @media only screen and (max-width: 767px) {
  .breadcrumb::after {
  right: 22%;
